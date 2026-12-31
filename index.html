@@ -1276,6 +1276,30 @@ h1,h2,h3{font-weight:900;letter-spacing:-.01em}
       ["vs-v-apini","Vīriešu tēma: kas alum dod rūgtumu?",["Apiņi","Iesals","Raugs","Cukurs"],0],
       ["vs-s-draugi","Sieviešu tēma: kā sauc seriālu par Reičelu, Moniku un Fēbi?",["„Sekss un lielpilsēta”","„Izmisušās mājsaimnieces”","„Tenku meitene”","„Draugi”"],3]
     ]},
+    {id:"patiesiba-mits", tile:"P/M", c:3, bg:"ballite", time:15, title:"Patiesība vai mīts", sub:"20 apgalvojumi, divi varianti",
+     desc:"Daba, vēsture, Latvija un svētku galds. Pie katra apgalvojuma jāizvēlas „Patiesība” vai „Mīts”. Pareizās atbildes jau atzīmētas.",
+     name:null, gender:false, eventTitle:"Patiesība vai mīts", eyebrow:"", q:[
+      ["pm-muris","Ķīnas mūris ir redzams no kosmosa ar neapbruņotu aci.",["Patiesība","Mīts","",""],1],
+      ["pm-banans","Botāniski banāns ir oga, bet zemene nav.",["Patiesība","Mīts","",""],0],
+      ["pm-astonkajis","Astoņkājim ir trīs sirdis.",["Patiesība","Mīts","",""],0],
+      ["pm-zivtina","Zelta zivtiņa atceras tikai pēdējās 3 sekundes.",["Patiesība","Mīts","",""],1],
+      ["pm-vikingi","Vikingi kaujās nēsāja ķiveres ar ragiem.",["Patiesība","Mīts","",""],1],
+      ["pm-medus","Medus var stāvēt tūkstošiem gadu un nesabojāties.",["Patiesība","Mīts","",""],0],
+      ["pm-koslene","Norīta košļene kuņģī paliek 7 gadus.",["Patiesība","Mīts","",""],1],
+      ["pm-eifelis","Eifeļa torni sākotnēji bija paredzēts pēc 20 gadiem nojaukt.",["Patiesība","Mīts","",""],0],
+      ["pm-upes","Latvijā ir ap 12 000 upju un strautu.",["Patiesība","Mīts","",""],0],
+      ["pm-versis","Vērsis korridā niknojas tieši no sarkanās krāsas.",["Patiesība","Mīts","",""],1],
+      ["pm-zibens","Zibens nekad nespēr divreiz vienā un tajā pašā vietā.",["Patiesība","Mīts","",""],1],
+      ["pm-smadzenes","Cilvēks izmanto tikai 10% savu smadzeņu.",["Patiesība","Mīts","",""],1],
+      ["pm-kleopatra","Kleopatra dzīvoja tuvāk pirmajai nolaišanās reizei uz Mēness nekā Gizas Lielās piramīdas celšanai.",["Patiesība","Mīts","",""],0],
+      ["pm-karogs","Sarkanbaltsarkanais karogs pirmo reizi minēts jau 13. gadsimtā.",["Patiesība","Mīts","",""],0],
+      ["pm-burkani","Ja ēd daudz burkānu, tumsā var redzēt labāk.",["Patiesība","Mīts","",""],1],
+      ["pm-saule","Saule patiesībā ir balta, nevis dzeltena.",["Patiesība","Mīts","",""],0],
+      ["pm-kamielis","Kamielis kuprī uzkrāj ūdeni.",["Patiesība","Mīts","",""],1],
+      ["pm-spiediens","Šampanieša pudelē ir lielāks spiediens nekā auto riepā.",["Patiesība","Mīts","",""],0],
+      ["pm-perinjons","Šampanieti izgudroja mūks Doms Perinjons.",["Patiesība","Mīts","",""],1],
+      ["pm-jugendstils","Rīgā ir lielākā jūgendstila ēku koncentrācija pasaulē.",["Patiesība","Mīts","",""],0]
+    ]},
     {id:"xmas", tile:"★", c:3, bg:"sniegs", title:"Ziemassvētki", sub:"Svētku viktorīna",
      desc:"Tradīcijas un svētku fakti. Pareizās atbildes jau atzīmētas.",
      name:null, gender:false, eventTitle:"Ziemassvētku viktorīna", eyebrow:"", q:[
@@ -1291,7 +1315,7 @@ h1,h2,h3{font-weight:900;letter-spacing:-.01em}
       ["xm-piparkukas","Kura garšviela piparkūkās parasti nav?",["Kanēlis","Krustnagliņas","Ingvers","Kurkuma"],3]
     ]}
   ];
-  var TPL_ORDER = ["blank","adult","kid","baby1","baby12","wedding","babyshower","work","latvija","aktualitates","jaunais-gads","viriesi-sievietes","xmas"];
+  var TPL_ORDER = ["blank","adult","kid","baby1","baby12","wedding","babyshower","work","latvija","aktualitates","jaunais-gads","viriesi-sievietes","patiesiba-mits","xmas"];
   TEMPLATES.sort(function(a, b){ return TPL_ORDER.indexOf(a.id) - TPL_ORDER.indexOf(b.id); });
   function tplById(id){ for(var i = 0; i < TEMPLATES.length; i++) if(TEMPLATES[i].id === id) return TEMPLATES[i]; return TEMPLATES[0]; }
 
